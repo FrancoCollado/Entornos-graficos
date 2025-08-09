@@ -1,0 +1,81 @@
+EJERCICIO 1
+
+1) Html es un lenguaje etiquetado creado para el diseño de paginas web, Fue creada la primer version en 1990 (html1). Hoy usamos html 5
+2) *Uso correcto de la semantica
+   *Separar contenido y presentacion
+   *Diseñar para accesibiliad
+   *Usar html valido y bien estructurado
+   * diseñar para multiples dispositivos y navegadores
+   * Usar enlaces accesibles y comprensibles
+   *INcluir metadatos relevantes
+   * Evitar elementos obsoletos
+3) Un atributo se encuentra desaprobado cuando no se recomienda el uso, se planea eliminar o cuando se ofrece una alternativa mas adecuada, un atributo se encuentra obsoleto cuando yua no funciona, su uso tiene consecuencias o ya no forma parte del estandar
+4) El DTD ( Document type definition ) es una declaracion al inicio del documento que especifica las reglas que debe seguir el codigo, indicando: version de html, atributos permitidos y estructuras.
+5) Los metadatos son datos sobre los datos, en htmls es info que se pone en el head. No es visualizable por el usuario pero si por navegadores, validaciones, motores de biuqeuda, etc. Se usa mediante <meta/>
+
+EJERCICIO 2
+
+a) Va en el head, es un avuso o notificacion de un update
+b) Va en el body, la etiqueta div define una seccion dentro del bloque
+c) Va en el body, la etiqueta img src muestra una imagen, los atributos son el tamaño, nombre, pasar puntero por encima y link
+d) Va en el head, la etiqueta es meta y sirve para poner metadatos, los atributos son keywords y http-equiv = "expires"
+e) Va en el body, la etiqueta <a/> crea un hipervinculo. Los atributos son href ( coloca url ), type ( coloca tipo mime ), hreflang ( coloca idioma ), charset ( coloca caracteres ), rel ( coloca relacion )
+f) Va en el body, las etiquetas son table ( tabla ), caption ( titulo ), tr ( fila ), td ( columna ), th ( encabezado ). Los atributos son align ( alineacion ) , summary ( titulo ) y width ( ancho de la tabla en pixeles )
+
+EJERCICIO 3
+
+a)
++Crea un hipervinculo para ir a google
++Abre el hipervinculo en otra pestaña
++Abre el hipervinculo en texto, en español, con caract = "UTF - 8"
++No abre nada, referencia vacia
++No abre nada
++No se ve nada
+
+b)
++Una imagen de nombre "imagen 1" y al lado un link de google
++El link estara en la imagen
++Todo es link
++Dos links a google juntos pero hechos por separado
+
+c)
+Lista con items
+Lista numerada del 1 al 3
+Lista numerada con un solo ítem
+Lista numerada que comienza en el 2
+Lista numerada que comienza en el 3
+Texto con formato de bloque
+
+d)
+Tabla con encabezados centrados por defecto
+Tabla con encabezados simulados usando texto en negrita centrado dentro de celdas normales
+
+e)
+Tabla con título “caption”
+Tabla con título centrado ocupando todo el ancho mediante celda con colspan=3
+
+f)
+Tabla con celda izquierda que ocupa dos filas (rowspan=2)
+Tabla con celda izquierda que ocupa dos columnas en la segunda fila (colspan=2)
+
+g)
+Tabla con primera celda que ocupa dos columnas y dos filas (colspan=2 y rowspan=2)
+Tabla sin combinación de columnas, con bordes sin espacio interno ni separación (cellpadding=0, cellspacing=0)
+
+h)
+Formulario con campo de usuario y clave dentro de fieldset y botón de envío (submit)
+Formulario con texto LOGIN, campos de usuario y clave en etiquetas label y botón de envío (submit)
+Formulario con fieldset, campos de usuario y clave, pero botón de reinicio (reset) en lugar de envío (submit)
+
+i)
+Botón con imagen y texto en negrita dentro de etiqueta button
+Botón simple con texto usando input type="button"
+
+j)
+Radio buttons agrupados con mismo nombre ("opcion")
+Radio buttons con nombres diferentes ("opcion1" y "opcion2"), no agrupados
+
+k)
+Lista desplegable simple con grupos de opciones
+Lista desplegable múltiple (permite seleccionar varias opciones) con grupos de opciones
+ 
